@@ -1,4 +1,4 @@
-CivicBridge — Multi-Stakeholder Civic Collaboration Platform
+#**CivicBridge — Multi-Stakeholder Civic Collaboration Platform**
 An interactive prototype platform designed for civic-tech hackathons, implementing a multi-stakeholder collaboration architecture aligned with UN Sustainable Development Goal 17 (Partnerships for the Goals).
 
 Overview
